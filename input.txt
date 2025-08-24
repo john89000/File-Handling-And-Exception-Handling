@@ -1,0 +1,4 @@
+My name is John Oito.
+I am a Software Engineering student at USIU.
+I have experience with projects in AI, databases, and web development.
+I enjoy working on real-world technology challenges and solving problems.
